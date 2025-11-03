@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+	exclude: rootscrollgutter;
+	themes:
+		wireframe --default,
+		luxury --prefersdark;
+}
